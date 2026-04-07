@@ -17,3 +17,24 @@ A hands-on lab where Bauhaus InfAU students use AI-assisted coding to build a we
 2. Clone this repo and open it in VS Code
 3. Start Claude Code and give it the contents of `prompt.md` to build your app
 4. Customize and extend it your own way
+
+## Local Development
+
+```bash
+npm install     # install dependencies
+npm run dev     # start dev server at http://localhost:5173
+npm run build   # build for production
+```
+
+## Re-fetching OSM Data
+
+The building and street data is pre-fetched from OpenStreetMap. To refresh it:
+
+```bash
+npm run fetch-data
+```
+
+## Live Demo
+
+Deployed automatically on push to `main` via GitHub Actions:
+https://Bauhaus-InfAU.github.io/ai-lab/
