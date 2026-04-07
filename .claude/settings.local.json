@@ -4,7 +4,25 @@
       "Bash(ls:*)",
       "Bash(git add:*)",
       "Bash(git commit:*)",
-      "Bash(git push:*)"
+      "Bash(git push:*)",
+      "WebFetch(domain:wiki.openstreetmap.org)",
+      "WebFetch(domain:www.openstreetmap.org)",
+      "WebFetch(domain:www.npmjs.com)",
+      "WebFetch(domain:nominatim.openstreetmap.org)",
+      "WebFetch(domain:docs.pmnd.rs)",
+      "WebFetch(domain:pmndrs.github.io)",
+      "WebFetch(domain:r3f.docs.pmnd.rs)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:ui.shadcn.com)",
+      "WebFetch(domain:overpass-turbo.eu)",
+      "WebFetch(domain:overpass-api.de)",
+      "Bash(node:*)",
+      "WebFetch(domain:vite.dev)",
+      "WebFetch(domain:registry.npmjs.org)",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(npx vite:*)",
+      "Bash(npx shadcn@latest:*)"
     ]
   }
 }
